@@ -1,8 +1,10 @@
 fastapi
-uvicorn[standard]
+uvicorn
 streamlit
 pandas
 numpy
 requests
-scikit-learn
 plotly
+scikit-learn
+matplotlib
+seaborn
